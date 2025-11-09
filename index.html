@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMP PGRI Gringsing Batang - Pendidikan Berkarakter 2025</title>
+    <meta name="description" content="Website Resmi SMP PGRI Gringsing: NPSN 20322723, 173 Siswa, 13 Guru, Akreditasi B. Kurikulum Merdeka, Fasilitas Lengkap di Kec. Gringsing, Kab. Batang.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body data-theme="light">
+    <!-- Dark Mode Toggle -->
+    <button id="theme-toggle" class="fixed top-4 right-4 z-50 p-3 bg-blue-600 text-white rounded-full shadow-lg hover:bg-blue-700 transition-all">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top" class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-40 bg-white/90 backdrop-blur-md shadow-lg dark:bg-gray-800/90">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2">
+                <img src="images/logo-3d.png" alt="Logo SMP PGRI Gringsing" class="logo-3d h-10 w-10">
+                <span class="text-2xl font-bold text-blue-600 dark:text-blue-400 nama-sekolah">SMP PGRI Gringsing</span>
+            </a>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#home" class="nav-link 3d-text">Beranda</a></li>
+                <li><a href="#profil" class="nav-link 3d-text">Profil</a></li>
+                <li><a href="#kurikulum" class="nav-link 3d-text">Kurikulum</a></li>
+                <li><a href="#guru" class="nav-link 3d-text">Guru</a></li>
+                <li><a href="#fasilitas" class="nav-link 3d-text">Fasilitas</a></li>
+                <li><a href="#kegiatan" class="nav-link 3d-text">Kegiatan</a></li>
+                <li><a href="#galeri" class="nav-link 3d-text">Galeri</a></li>
+                <li><a href="#kontak" class="nav-link 3d-text">Kontak</a></li>
+            </ul>
+            <button class="md:hidden text-xl" onclick="toggleMobileMenu()">☰</button>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-white dark:bg-gray-800 p-4 space-y-2 border-t">
+            <a href="#home" onclick="toggleMobileMenu()" class="block py-2">Beranda</a>
+            <a href="#profil" onclick="toggleMobileMenu()" class="block py-2">Profil</a>
+            <a href="#kurikulum" onclick="toggleMobileMenu()" class="block py-2">Kurikulum</a>
+            <a href="#guru" onclick="toggleMobileMenu()" class="block py-2">Guru</a>
+            <a href="#fasilitas" onclick="toggleMobileMenu()" class="block py-2">Fasilitas</a>
+            <a href="#kegiatan" onclick="toggleMobileMenu()" class="block py-2">Kegiatan</a>
+            <a href="#galeri" onclick="toggleMobileMenu()" class="block py-2">Galeri</a>
+            <a href="#kontak" onclick="toggleMobileMenu()" class="block py-2">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Section Beranda -->
+    <section id="home" class="section relative bg-gradient-to-br from-blue-500 to-indigo-600 text-white">
+        <div id="three-hero"></div>
+        <div class="container mx-auto text-center py-20 relative z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 nama-sekolah">Selamat Datang di SMP PGRI Gringsing</h1>
+            <p class="text-xl md:text-2xl mb-6 max-w-3xl mx-auto">Sekolah Swasta Unggul Berlandaskan Iman & Takwa sejak 1983. NPSN: 20322723 | Akreditasi B. 173 Siswa, 13 Guru di Kab. Batang.</p>
+            <a href="#kontak" class="btn-3d mr-4">Daftar PPDB 2026</a>
+            <button onclick="toggleTheme()" class="btn-3d">Toggle Dark Mode</button>
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="grid md:grid-cols-4 gap-4 text-center">
+                <div class="3d-card bg-white/20 p-4 rounded-lg"><h3 class="text-2xl font-bold">173</h3><p>Siswa</p></div>
+                <div class="3d-card bg-white/20 p-4 rounded-lg"><h3 class="text-2xl font-bold">13</h3><p>Guru</p></div>
+                <div class="3d-card bg-white/20 p-4 rounded-lg"><h3 class="text-2xl font-bold">1983</h3><p>Berdiri</p></div>
+                <div class="3d-card bg-white/20 p-4 rounded-lg"><h3 class="text-2xl font-bold">B</h3><p>Akreditasi</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Profil -->
+    <section id="profil" class="section bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">Profil Sekolah</h2>
+            <div id="three-timeline" style="height: 400px; margin-bottom: 2rem;"></div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="3d-card p-6 bg-white dark:bg-gray-700 rounded-lg shadow-lg">
+                    <h3 class="text-3xl font-bold mb-4 text-blue-600">Sejarah Singkat</h3>
+                    <p class="text-lg">Didirikan tahun 1983 berdasarkan SK Kemdikbud, SMP PGRI Gringsing berada di bawah naungan Persatuan Guru Republik Indonesia (PGRI) Cabang Batang. Berlokasi di Jl. Desa Ketanggan, RT 15/RW 5, Dusun Bantaran, Desa Ketanggan, Kec. Gringsing, Kab. Batang, Jawa Tengah 51281. Sekolah ini fokus mencerdaskan 173 siswa dengan 13 guru profesional.</p>
+                </div>
+                <div class="3d-card p-6 bg-white dark:bg-gray-700 rounded-lg shadow-lg">
+                    <h3 class="text-3xl font-bold mb-4 text-blue-600">Visi & Misi</h3>
+                    <p><strong>Visi:</strong> Mewujudkan lembaga pendidikan unggul berbasis iman, takwa, dan kompetensi abad 21 untuk generasi Batang yang berkarakter.</p>
+                    <ul class="mt-4 space-y-2 list-disc pl-5">
+                        <li>Mengimplementasikan Kurikulum Merdeka dengan inovasi 3D learning.</li>
+                        <li>Meningkatkan kualitas 13 guru melalui pelatihan sertifikasi.</li>
+                        <li>Menyediakan fasilitas memadai dan kemitraan masyarakat Gringsing.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <h3 class="text-3xl font-bold mb-4">Struktur Organisasi</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="3d-card p-4 bg-blue-100 dark:bg-gray-600 rounded-lg">Kepala Sekolah: Muhammad Setia Budi</div>
+                    <div class="3d-card p-4 bg-green-100 dark:bg-gray-600 rounded-lg">Wakil Kepala: Ahmad Fauzi, S.Pd.</div>
+                    <div class="3d-card p-4 bg-purple-100 dark:bg-gray-600 rounded-lg">Operator: Zaenal Muarif</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Kurikulum -->
+    <section id="kurikulum" class="section bg-white dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">Kurikulum Merdeka 2025</h2>
+            <div id="three-infografis" style="height: 400px; margin-bottom: 2rem;"></div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="3d-card p-6 bg-blue-100 dark:bg-gray-700 rounded-lg shadow-lg">
+                    <i class="fas fa-book-open text-4xl text-blue-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Gerakan Literasi Nasional</h3>
+                    <p>Klub baca & menulis untuk 173 siswa, integrasi Projek P5.</p>
+                </div>
+                <div class="3d-card p-6 bg-green-100 dark:bg-gray-700 rounded-lg shadow-lg">
+                    <i class="fas fa-robot text-4xl text-green-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">STEM & AI Education</h3>
+                    <p>Lab sains dengan coding dasar, workshop AI untuk pengembangan kompetensi abad 21.</p>
+                </div>
+                <div class="3d-card p-6 bg-purple-100 dark:bg-gray-700 rounded-lg shadow-lg">
+                    <i class="fas fa-heart text-4xl text-purple-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Pendidikan Karakter PGRI</h3>
+                    <p>Pembinaan akhlak mulia berbasis iman dan takwa, sesuai visi PGRI.</p>
+                </div>
+                <div class="3d-card p-6 bg-orange-100 dark:bg-gray-700 rounded-lg shadow-lg">
+                    <i class="fas fa-globe text-4xl text-orange-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Bahasa & Global Skills</h3>
+                    <p>Bahasa Inggris intensif dengan simulasi 3D VR untuk pertukaran budaya.</p>
+                </div>
+            </div>
+            <div class="mt-12">
+                <h3 class="text-3xl font-bold text-center mb-8">Jadwal Pelajaran Contoh</h3>
+                <table class="w-full bg-gray-100 dark:bg-gray-700 rounded-lg overflow-hidden">
+                    <thead class="bg-blue-500 text-white">
+                        <tr><th class="p-4">Hari</th><th class="p-4">Pagi</th><th class="p-4">Siang</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="p-4">Senin</td><td>Matematika, IPA</td><td>Agama, Seni</td></tr>
+                        <!-- Tambah baris lengkap -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Guru -->
+    <section id="guru" class="section bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">13 Guru & 1 Staf</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 14 cards dengan foto src="images/[nama].jpg" -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Fasilitas -->
+    <section id="fasilitas" class="section bg-white dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">Fasilitas Modern</h2>
+            <div id="three-tour" style="height: 400px; margin-bottom: 2rem;"></div>
+            <!-- Grid cards -->
+        </div>
+    </section>
+
+    <!-- Section Kegiatan -->
+    <section id="kegiatan" class="section bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">Kegiatan & Ekstrakurikuler</h2>
+            <!-- Grid cards -->
+        </div>
+    </section>
+
+    <!-- Section Galeri -->
+    <section id="galeri" class="section bg-white dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">Galeri Kegiatan</h2>
+            <div id="three-grid" style="height: 400px; margin-bottom: 2rem;"></div>
+            <!-- Grid gambar -->
+        </div>
+    </section>
+
+    <!-- Section Kontak -->
+    <section id="kontak" class="section bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 dark:text-white">Hubungi Kami & PPDB</h2>
+            <div id="three-map" style="height: 400px; margin-bottom: 2rem;"></div>
+            <!-- Form kontak -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 text-center">
+        <p>&copy; 2025 SMP PGRI Gringsing Batang. NPSN: 20322723 | Swasta | Akreditasi B</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r150/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
